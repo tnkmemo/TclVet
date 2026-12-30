@@ -1,0 +1,8 @@
+{
+  "rules": {"W302": "warning"},
+  "tcl_commands": {
+    "read_verilog": {"min_args": 1},
+    "team::check_top": {"min_args": 1, "max_args": 1},
+    "report_timing": {}
+  }
+}
