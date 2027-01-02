@@ -69,6 +69,14 @@ greet Ada
 
 ## VS Code で試す
 
+Tcl ファイルに `lsort -integre {42 7 18 3}` と書くと、TclVet が U102 を表示します。`-integre` にカーソルを置き、`Ctrl+.` で `-integer` を選ぶと診断が消えます。
+
+![OpenVSCode Server で TclVet が lsort のオプションを -integer に修正する候補を表示](docs/images/tcl-quick-fix.png)
+
+*撮影環境は OpenVSCode Server と TclVet 1.0.0 です。*
+
+Tcl ファイルを開いても診断が出ない場合は、コマンドパレットで「TclVet: 解析サーバーを再起動」を実行してください。
+
 1. 「VSIX からインストール」で同梱の VSIX を選びます。`tclvet.serverPath` が空なら同梱版を使います。
 2. `review` のコピーを信頼済みフォルダーとして開き、`args.tcl` の2行目を上記のように直して P103 が消えることを確認します。
 3. `tclvet.projectEntry` を `main.tcl` に設定し、`main.tcl` の `scale` で F12 を押すと `lib.tcl` の定義に移動します。

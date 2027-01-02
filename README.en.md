@@ -42,6 +42,14 @@ Use `./tclvet --project review/main.tcl --json` to check a Tcl project. Literal 
 
 ## VS Code
 
+Try `lsort -integre {42 7 18 3}` in a Tcl file. Place the cursor on `-integre`, press `Ctrl+.` and select `-integer` to clear U102.
+
+![TclVet suggests correcting the lsort option to -integer in OpenVSCode Server](docs/images/tcl-quick-fix.png)
+
+*Captured in OpenVSCode Server with TclVet 1.0.0.*
+
+If no diagnostics appear when you open a Tcl file, run `TclVet: 解析サーバーを再起動` (restart the analysis server) from the Command Palette.
+
 Install the bundled VSIX. Open a trusted copy of the `review` folder and fix line 2 of `args.tcl` as shown above. P103 should disappear.
 
 Open a copy of review as a folder and set tclvet.projectEntry to main.tcl. Try F12 on scale, then Shift+F12 on its definition. Ctrl+Space offers built-ins, procedures, configured commands, variables and selected options. Enable tclvet.useConfig to load the sample tclvet.json. Change scale to sclae and use Ctrl+. on W302 to review a correction. U102 also offers spelling fixes for selected Tcl options.
