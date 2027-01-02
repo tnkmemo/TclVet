@@ -1,5 +1,6 @@
 # TclVet — Tcl Linter with SDC Support
 
+[![VS Code Marketplace](https://img.shields.io/badge/VS_Code_Marketplace-TclVet-007ACC)](https://marketplace.visualstudio.com/items?itemName=tnkmemo.tclvet)
 [![Release 1.0.0](https://img.shields.io/badge/release-v1.0.0-166534)](https://github.com/tnkmemo/TclVet/releases/tag/v1.0.0)
 [![Windows x64 · Linux x86-64](https://img.shields.io/badge/Windows_x64-Linux_x86--64-2563eb)](https://github.com/tnkmemo/TclVet/releases/tag/v1.0.0)
 [![GitHub release asset downloads](https://img.shields.io/github/downloads/tnkmemo/TclVet/total?label=asset%20downloads)](https://github.com/tnkmemo/TclVet/releases)
@@ -8,7 +9,19 @@ TclVet checks Tcl scripts for misspelled variables, argument errors and simple e
 
 [日本語](README.md) · [User guide](MANUAL.en.md) · [Coverage](COMMANDS.md) · [Tests](TESTS.md) · [Changelog](CHANGELOG.md)
 
-## Download
+## Install in VS Code
+
+[Open TclVet in the Marketplace](https://marketplace.visualstudio.com/items?itemName=tnkmemo.tclvet) or press `Ctrl+P` in VS Code, paste the following command and press Enter.
+
+```text
+ext install tnkmemo.tclvet
+```
+
+The extension includes the analyzer and supports VS Code 1.85 or later on Windows x64 and Linux x64. Open a trusted folder to start checking Tcl and SDC files.
+
+## CLI, Vim and offline downloads
+
+<a id="download"></a>
 
 Individuals and companies can use TclVet free of charge, including at work. Review [TclVet's terms](TERMS.md) for restrictions on modification and redistribution.
 
@@ -62,7 +75,7 @@ P110 flags missing operands, operators and mismatched parentheses in simple Tcl 
 
 - Run `./tclvet review/typo.sdc --json --ranges` to see the warning and its location. Exit 1 is expected. The corrected file review/fixed.sdc returns [] and exits 0. Invalid arguments return 2.
 - Run `./tclvet --project downstream/main.sdc --impact-clock PLL --json` to follow project sources and inspect downstream clocks.
-- Install the matching VSIX in VS Code. Leave tclvet.serverPath empty to use the bundled executable. Open review/typo.sdc in a trusted folder and use Ctrl+. on SXS to review the suggested fix.
+- For offline installation, use the matching VSIX in VS Code. Leave tclvet.serverPath empty to use the bundled executable. Open review/typo.sdc in a trusted folder and use Ctrl+. on SXS to review the suggested fix.
 
 See [supported commands](COMMANDS.md) and [distribution terms](TERMS.md). Support is partial. Validate constraints and timing in your design tools. Only use --run on trusted input because it executes Tcl through external tclsh 8.6. Use synthetic data for bug reports.
 
