@@ -7,7 +7,7 @@
 
 TclVet は Tcl スクリプトを実行せずに、変数名の誤りや引数の過不足を見つける Linter です。半導体設計で使う SDC のクロック参照や制約の矛盾もチェックできます。
 
-[English](README.en.md) · [利用ガイド](MANUAL.md) · [対応範囲](COMMANDS.md) · [検証結果](TESTS.md) · [更新履歴](CHANGELOG.md)
+[English](README.en.md) · [利用ガイド](MANUAL.md) · [対応範囲](COMMANDS.md) · [ルール一覧](RULES.md) · [検証結果](TESTS.md) · [更新履歴](CHANGELOG.md)
 
 ## VS Code にインストール
 

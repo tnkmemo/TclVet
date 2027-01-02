@@ -1,5 +1,7 @@
 # 対応範囲 / Supported commands
 
+[全41診断のルール一覧 / All 41 diagnostic rules](RULES.md)
+
 ## Tcl
 
 P101 は波括弧・二重引用符・コマンド置換の区切り、P103 は次の基本コマンドで静的に判断できる引数の個数を検査します。

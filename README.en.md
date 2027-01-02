@@ -7,7 +7,7 @@
 
 TclVet checks Tcl scripts for misspelled variables, argument errors and simple expression errors without executing your code. It also checks SDC clock references and timing constraints.
 
-[日本語](README.md) · [User guide](MANUAL.en.md) · [Coverage](COMMANDS.md) · [Tests](TESTS.md) · [Changelog](CHANGELOG.md)
+[日本語](README.md) · [User guide](MANUAL.en.md) · [Coverage](COMMANDS.md) · [Diagnostic rules](RULES.md) · [Tests](TESTS.md) · [Changelog](CHANGELOG.md)
 
 ## Install in VS Code
 
