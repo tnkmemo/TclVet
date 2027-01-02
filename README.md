@@ -1,5 +1,6 @@
 # TclVet — Tcl Linter with SDC Support
 
+[![VS Code Marketplace](https://img.shields.io/badge/VS_Code_Marketplace-TclVet-007ACC)](https://marketplace.visualstudio.com/items?itemName=tnkmemo.tclvet)
 [![Release 1.0.0](https://img.shields.io/badge/release-v1.0.0-166534)](https://github.com/tnkmemo/TclVet/releases/tag/v1.0.0)
 [![Windows x64 · Linux x86-64](https://img.shields.io/badge/Windows_x64-Linux_x86--64-2563eb)](https://github.com/tnkmemo/TclVet/releases/tag/v1.0.0)
 [![GitHub release asset downloads](https://img.shields.io/github/downloads/tnkmemo/TclVet/total?label=asset%20downloads)](https://github.com/tnkmemo/TclVet/releases)
@@ -8,7 +9,19 @@ TclVet は Tcl スクリプトを実行せずに、変数名の誤りや引数�
 
 [English](README.en.md) · [利用ガイド](MANUAL.md) · [対応範囲](COMMANDS.md) · [検証結果](TESTS.md) · [更新履歴](CHANGELOG.md)
 
-## ダウンロード
+## VS Code にインストール
+
+[Marketplace で TclVet を開く](https://marketplace.visualstudio.com/items?itemName=tnkmemo.tclvet)か、VS Code で `Ctrl+P` を押し、次のコマンドを入力して Enter を押します。
+
+```text
+ext install tnkmemo.tclvet
+```
+
+Windows x64・Linux x64 の VS Code 1.85 以降に対応しています。解析エンジンは拡張機能に含まれています。信頼済みのフォルダーで [Tcl の修正候補を試す](#vs-code-で試す)ことができます。
+
+## CLI・Vim・オフライン用のダウンロード
+
+<a id="ダウンロード"></a>
 
 個人・法人ともに業務を含め無償で利用できます。改変・再配布には条件があります。[TclVet の使用許諾条件](TERMS.md)をご確認ください。
 
@@ -77,7 +90,7 @@ Tcl ファイルに `lsort -integre {42 7 18 3}` と書くと、TclVet が U102 
 
 Tcl ファイルを開いても診断が出ない場合は、コマンドパレットで「TclVet: 解析サーバーを再起動」を実行してください。
 
-1. 「VSIX からインストール」で同梱の VSIX を選びます。`tclvet.serverPath` が空なら同梱版を使います。
+1. オフラインで導入する場合は「VSIX からインストール」でOSに合う VSIX を選びます。`tclvet.serverPath` が空なら同梱版を使います。
 2. `review` のコピーを信頼済みフォルダーとして開き、`args.tcl` の2行目を上記のように直して P103 が消えることを確認します。
 3. `tclvet.projectEntry` を `main.tcl` に設定し、`main.tcl` の `scale` で F12 を押すと `lib.tcl` の定義に移動します。
 
